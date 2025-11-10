@@ -1,4 +1,4 @@
-SRC = Megaphone.cpp
+SRC = megaphone.cpp
 NAME = ex00
 
 CC = c++
