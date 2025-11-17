@@ -6,13 +6,13 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/04 17:26:21 by manter            #+#    #+#             */
-/*   Updated: 2025/11/05 14:14:28 by manter           ###   ########.fr       */
+/*   Updated: 2025/11/17 08:48:01 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef ZOMBIE_HPP
 #define ZOMBIE_HPP
-// #include <iomanip>
+
 #include <iostream>
 #include <string>
 

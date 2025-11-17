@@ -7,11 +7,9 @@ FLAG =  -Wall -Wextra -Werror -std=c++98
 
 OBJ = ${SRC:.cpp=.o}
 
+all : ${NAME}
 
 %.o : %.cpp Zombie.hpp
-	${CC} ${FLAG}  -c $< -o $@
-
-all : ${NAME}
 
 ${NAME} : ${OBJ}
 	${CC} ${FLAG} ${OBJ} -o ${NAME}

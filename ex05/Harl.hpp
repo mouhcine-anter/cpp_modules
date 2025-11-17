@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/08 18:24:26 by manter            #+#    #+#             */
-/*   Updated: 2025/11/08 19:57:36 by manter           ###   ########.fr       */
+/*   Updated: 2025/11/17 11:13:35 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,5 +26,5 @@ class Harl
         void error(void);
     public:
         Harl();
-        void complain( std::string level );
+        void complain(std::string level);
 };

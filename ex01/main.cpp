@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/05 14:41:55 by manter            #+#    #+#             */
-/*   Updated: 2025/11/05 15:42:15 by manter           ###   ########.fr       */
+/*   Updated: 2025/11/17 11:10:33 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,8 @@ int main ()
     int i;
     i = 0;
     Zombie *bigZombie = zombieHorde(5, "mouhcine");
+    if(!bigZombie)
+        return (1);
     while(i < 5)
     {
         bigZombie->announce();
