@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/05 15:12:58 by manter            #+#    #+#             */
-/*   Updated: 2025/11/17 11:10:05 by manter           ###   ########.fr       */
+/*   Updated: 2025/11/17 14:58:51 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,10 +30,6 @@ Zombie* zombieHorde( int N, std::string name )
         return NULL;
     }
     Zombie* bigZombie = new Zombie[N];
-    if (bigZombie == NULL) {
-        std::cerr << "Memory allocation failed!" << std::endl;
-        return NULL;
-    }
     i = 0;
     while(i < N)
     {

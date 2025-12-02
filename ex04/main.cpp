@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/07 18:10:37 by manter            #+#    #+#             */
-/*   Updated: 2025/11/17 11:01:26 by manter           ###   ########.fr       */
+/*   Updated: 2025/11/17 14:57:29 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,7 @@ int main (int ac, char **av)
     }
     std::string filename = av[1];
     std::string finalFile = filename + ".replace";
-    std::ofstream outputFile(finalFile);
+    std::ofstream outputFile(finalFile.c_str());
     if(!outputFile.is_open())
     {
         error(1, 0, NULL);
@@ -81,5 +81,3 @@ int main (int ac, char **av)
     }
     return (0);
 }
-// amine/namine -> hhhh   maktkhdemch // std::getline(inputFile, line) --> std::getline(inputFile, line,'\')
-//- you should check if the `new` operator failed in `Zombie.cpp`, and N should not be < 0
