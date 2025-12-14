@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 11:57:02 by manter            #+#    #+#             */
-/*   Updated: 2025/12/14 14:21:30 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/14 14:39:31 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ void ScavTrap::attack(const std::string& target)
 }
 
 void ScavTrap::guardGate() {
-    std::cout << "ScavTrap is now in Gate keeper mode!" << std::endl;
+    std::cout << "ScavTrap is a guard Gate" << std::endl;
 }
 
 ScavTrap::~ScavTrap() {

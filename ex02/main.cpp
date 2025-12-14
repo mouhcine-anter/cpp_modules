@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/07 15:05:19 by manter            #+#    #+#             */
-/*   Updated: 2025/12/13 16:01:57 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/14 14:41:59 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,21 +15,36 @@
 #include "FragTrap.hpp"
 
 int main() {
-    std::cout << "=== Testing ClapTrap ===\n";
-    ClapTrap clap("Bob");
-    clap.attack("target");
-    clap.takeDamage(5);
+    ClapTrap Clap1("clap1");
     
-    std::cout << "\n=== Testing ScavTrap ===\n";
-    ScavTrap scav("Guard");
-    scav.attack("enemy");
-    scav.guardGate();
+    Clap1.attack("enemy");
     
-    std::cout << "\n=== Testing FragTrap ===\n";
-    FragTrap frag;
-    frag.attack("target");
-    frag.highFivesGuys();
+    Clap1.takeDamage(5);
     
-    std::cout << "\n=== Destruction ===\n";
+    Clap1.beRepaired(3);
+    
+    ClapTrap Clap3 = Clap1;
+    
+    Clap3 = Clap1;
+    
+    ScavTrap scav1;
+    
+    scav1.attack("enemy");
+    
+    scav1.takeDamage(30);
+
+    scav1.beRepaired(20);
+
+    scav1.guardGate();
+
+    FragTrap frag1;
+    frag1.attack("enemy");
+    
+    frag1.takeDamage(5);
+    
+    frag1.beRepaired(3);
+    
+    frag1.highFivesGuys();
+    
     return 0;
 }

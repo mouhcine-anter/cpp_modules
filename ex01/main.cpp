@@ -6,26 +6,22 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/07 15:05:19 by manter            #+#    #+#             */
-/*   Updated: 2025/12/14 14:19:58 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/14 14:39:02 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ScavTrap.hpp"
 
 int main() {
-    std::cout << "=== Creating ScavTrap ===\n";
-    ScavTrap scav;
+    ScavTrap scav1;
     
-    std::cout << "\n=== Testing attack ===\n";
-    scav.attack("enemy");
+    scav1.attack("enemy");
     
-    std::cout << "\n=== Testing inherited functions ===\n";
-    scav.takeDamage(30);
-    scav.beRepaired(20);
-    
-    std::cout << "\n=== Testing special ability ===\n";
-    scav.guardGate();
-    
-    std::cout << "\n=== Destruction ===\n";
+    scav1.takeDamage(30);
+
+    scav1.beRepaired(20);
+
+    scav1.guardGate();
+
     return 0;
 }

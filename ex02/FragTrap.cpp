@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/08 12:36:04 by manter            #+#    #+#             */
-/*   Updated: 2025/12/13 15:58:18 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/14 14:40:05 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,7 +56,7 @@ void FragTrap::attack(const std::string& target)
 }
 
 void FragTrap::highFivesGuys() {
-    std::cout << "FragTrap " << Name << " requests high fives! ✋" << std::endl;
+    std::cout << "FragTrap high fives!" << std::endl;
 }
 
 FragTrap::~FragTrap()

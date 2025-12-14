@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/07 15:05:13 by manter            #+#    #+#             */
-/*   Updated: 2025/12/13 15:53:06 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/14 14:31:15 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,6 @@ void ClapTrap::attack(const std::string& target)
                   << ", causing " << AttackDamage << " points of damage!" << std::endl;
         EnergyPoints--;
     }
-        
 }
 
 void ClapTrap::beRepaired(unsigned int amount)
