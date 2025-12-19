@@ -6,45 +6,33 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/07 15:05:19 by manter            #+#    #+#             */
-/*   Updated: 2025/12/14 14:41:59 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/19 18:50:55 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ClapTrap.hpp"
-#include "ScavTrap.hpp"
-#include "FragTrap.hpp"
+#include "Animal.hpp"
+#include "Dog.hpp"
+#include "Cat.hpp"
+#include "WrongAnimal.hpp"
+#include "WrongCat.hpp"
 
-int main() {
-    ClapTrap Clap1("clap1");
-    
-    Clap1.attack("enemy");
-    
-    Clap1.takeDamage(5);
-    
-    Clap1.beRepaired(3);
-    
-    ClapTrap Clap3 = Clap1;
-    
-    Clap3 = Clap1;
-    
-    ScavTrap scav1;
-    
-    scav1.attack("enemy");
-    
-    scav1.takeDamage(30);
-
-    scav1.beRepaired(20);
-
-    scav1.guardGate();
-
-    FragTrap frag1;
-    frag1.attack("enemy");
-    
-    frag1.takeDamage(5);
-    
-    frag1.beRepaired(3);
-    
-    frag1.highFivesGuys();
-    
+int main()
+{
+    // Animal a;
+    const Animal* i = new Cat();
+    const Animal* j = new Dog();
+    std::cout << j->getType() << " " << std::endl;
+    std::cout << i->getType() << " " << std::endl;
+    j->makeSound();
+    i->makeSound();
+    delete j;
+    delete i;
+    std::cout << "/****** wrong clasessss *******/" << std::endl;
+    const WrongAnimal* meta2 = new WrongAnimal();
+    const WrongAnimal* i2 = new WrongCat();
+    std::cout << i2->getType() << " " << std::endl;
+    i2->makeSound();
+    delete meta2;
+    delete i2;
     return 0;
 }

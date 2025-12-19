@@ -1,4 +1,4 @@
-SRC = main.cpp  ClapTrap.cpp ScavTrap.cpp
+SRC = main.cpp  Animal.cpp Dog.cpp  WrongCat.cpp WrongAnimal.cpp Cat.cpp
 NAME = ex01
 CC = c++
 
@@ -8,7 +8,7 @@ OBJ = ${SRC:.cpp=.o}
 
 all : ${NAME}
 
-%.o : %.cpp ClapTrap.hpp ScavTrap.hpp
+%.o : %.cpp Animal.hpp Dog.hpp  WrongCat.hpp WrongAnimal.hpp Cat.hpp
 	${CC} ${FLAG}  -c $< -o $@
 
 

@@ -2,7 +2,7 @@ SRC = main.cpp  Animal.cpp Dog.cpp  WrongCat.cpp WrongAnimal.cpp Cat.cpp
 NAME = ex00
 CC = c++
 
-FLAG =  -Wall -Wextra -Werror -std=c++98
+ FLAG =  -Wall -Wextra -Werror -std=c++98
 
 OBJ = ${SRC:.cpp=.o}
 
