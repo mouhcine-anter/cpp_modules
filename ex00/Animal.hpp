@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/18 16:55:42 by manter            #+#    #+#             */
-/*   Updated: 2025/12/18 17:31:52 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/21 09:34:57 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,6 @@ class Animal
         Animal(std::string type);
         Animal(const Animal& newVal);
         Animal &operator=(const Animal& old);
-        std::string getType() const;
         virtual ~Animal();
         virtual void makeSound() const;
 };

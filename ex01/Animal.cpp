@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/18 16:55:33 by manter            #+#    #+#             */
-/*   Updated: 2025/12/18 17:31:53 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/21 09:34:49 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ Animal::Animal()
 
 Animal::Animal(std::string type)
 {   
-    std::cout << "Animal parameterised defaut constructor said hellow !!!!" << std::endl;
+    std::cout << "Animal parameterised "<< type << " constructor said hellow !!!!" << std::endl;
     this->type = type;
 }
 
@@ -41,11 +41,6 @@ Animal &Animal::operator=(const Animal& old)
 Animal::~Animal()
 {
     std::cout << "Animal distructor said hellow !!!!" << std::endl;
-}
-std::string Animal::getType() const
-{
-    std::cout << "Animal geter said hellow !!!!" << std::endl;
-    return (type);
 }
 
 void Animal::makeSound() const

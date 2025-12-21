@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/19 17:37:08 by manter            #+#    #+#             */
-/*   Updated: 2025/12/19 17:58:32 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/21 09:27:17 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,18 +47,4 @@ Brain &Brain::operator=(const Brain& old)
 Brain::~Brain()
 {
     std::cout << "Brain distructor said hellow !!!!" << std::endl;
-}
-
-std::string Brain::getIdea(int indice)
-{
-        std::cout << "Brain getter said hellow !!!!" << std::endl;
-        if (indice >= 0 && indice < 100)
-            return(this->ideas[indice]);
-    return ("");
-}
-void Brain::setIdea(std::string& idea, int indice)
-{
-    std::cout << "Brain setter said hellow !!!!" << std::endl;
-    if (indice >= 0 && indice < 100)
-        this->ideas[indice] = idea;
 }

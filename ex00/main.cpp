@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/07 15:05:19 by manter            #+#    #+#             */
-/*   Updated: 2025/12/18 18:00:20 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/21 09:40:10 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,6 @@ int main()
     const Animal* meta = new Animal();
     const Animal* i = new Cat();
     const Animal* j = new Dog();
-    std::cout << j->getType() << " " << std::endl;
-    std::cout << i->getType() << " " << std::endl;
     j->makeSound();
     i->makeSound();
     meta->makeSound();
@@ -36,5 +34,5 @@ int main()
     i2->makeSound();
     delete meta2;
     delete i2;
-    return 0;
+    return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/18 17:12:15 by manter            #+#    #+#             */
-/*   Updated: 2025/12/19 18:17:42 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/21 09:22:31 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,7 @@ Dog &Dog::operator=(const Dog& old)
 Dog::~Dog()
 {
     std::cout << "Dog distructor said hellow !!!!" << std::endl;
+    delete this->braine;
 }
 
 void Dog::makeSound() const 

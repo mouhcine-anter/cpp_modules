@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/19 17:37:06 by manter            #+#    #+#             */
-/*   Updated: 2025/12/19 17:58:15 by manter           ###   ########.fr       */
+/*   Updated: 2025/12/21 09:26:59 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,5 @@ class Brain
         Brain();
         Brain(const Brain& newVal);
         Brain &operator=(const Brain& old);
-        std::string getIdea(int indice);
-        void setIdea(std::string& idea, int indice);
         ~Brain();
 };
