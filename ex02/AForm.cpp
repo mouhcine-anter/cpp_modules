@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 13:56:29 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 18:40:47 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/04 15:13:34 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,10 +92,10 @@ const char *AForm::GradeTooLowException::what() const throw()
 }
 void AForm::isExecuted(const Bureaucrat& obj) const
 {
-    if(obj.getGrade() > _grade_exec)
-        throw AForm::GradeTooLowException();
-    else if (!getIndicator())
+    if(!getIndicator())
         throw AForm::FormNotSigned();
+    else if (obj.getGrade() > _grade_exec)
+        throw AForm::GradeTooLowException();
 }
 const char *AForm::FormNotSigned::what() const throw()
 {

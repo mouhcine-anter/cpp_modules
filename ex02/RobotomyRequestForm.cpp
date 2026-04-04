@@ -6,27 +6,28 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/03 15:16:32 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 18:23:44 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/04 15:06:16 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "PresidentialPardonForm.hpp"
+#include "RobotomyRequestForm.hpp"
 
-PresidentialPardonForm::PresidentialPardonForm() : _target("Default") , AForm("default", 25, 5)
+RobotomyRequestForm::RobotomyRequestForm() 
+: AForm("RobotomyRequestForm", 72, 45), _target("Default")
 {
-    std::cout << "PresidentialPardonForm defaut constructor said hellow !!!!" << std::endl;
+    std::cout << "RobotomyRequestForm defaut constructor said hellow !!!!" << std::endl;
 }
 
-PresidentialPardonForm::PresidentialPardonForm(const PresidentialPardonForm &obj) : AForm(obj)
+RobotomyRequestForm::RobotomyRequestForm(const RobotomyRequestForm &obj) : AForm(obj)
 {
-    std::cout << "PresidentialPardonForm copy constructor said hellow !!!!" << std::endl;
+    std::cout << "RobotomyRequestForm copy constructor said hellow !!!!" << std::endl;
     this->_target = obj._target;
     
 }
 
-PresidentialPardonForm &PresidentialPardonForm::operator=(const PresidentialPardonForm &old)
+RobotomyRequestForm &RobotomyRequestForm::operator=(const RobotomyRequestForm &old)
 {
-    std::cout << "PresidentialPardonForm copy assignment operator said hellow !!!!" << std::endl;
+    std::cout << "RobotomyRequestForm copy assignment operator said hellow !!!!" << std::endl;
     if (this != &old)
     {
         AForm::operator=(old);
@@ -35,23 +36,27 @@ PresidentialPardonForm &PresidentialPardonForm::operator=(const PresidentialPard
     return (*this);
 }
 
-PresidentialPardonForm::PresidentialPardonForm(std::string target) : AForm("default", 25, 5) , _target(target) 
+RobotomyRequestForm::RobotomyRequestForm(std::string target) : AForm("RobotomyRequestForm", 72, 45) , _target(target) 
 {
-    std::cout << "PresidentialPardonForm parameterised  constructor said hellow !!!!" << std::endl;
+    std::cout << "RobotomyRequestForm parameterised  constructor said hellow !!!!" << std::endl;
 }
 
-std::string PresidentialPardonForm::getTarget() const
+std::string RobotomyRequestForm::getTarget() const
 {
     return (this->_target);
 }
 
-PresidentialPardonForm::~PresidentialPardonForm()
+RobotomyRequestForm::~RobotomyRequestForm()
 {
-    std::cout << "PresidentialPardonForm distructor said hellow !!!!" << std::endl;
+    std::cout << "RobotomyRequestForm distructor said hellow !!!!" << std::endl;
 }
 
-void PresidentialPardonForm::execute(const Bureaucrat &obj) const
+void RobotomyRequestForm::execute(const Bureaucrat &obj) const
 {
-    isExecuted(obj);
-    std::cout << getTarget() <<  " has been pardoned by Zaphod Beeblebrox." << std::endl;
+    isExecuted(obj);    
+    std::cout << "***noiiiiiiiizzzzzzzzz*" << std::endl;
+    if (std::rand() % 2)
+        std::cout << getTarget() <<  " has been robotomized successfull" << std::endl;
+    else 
+         std::cout <<  "robotomy failed : " << getTarget()  <<std::endl;
 }

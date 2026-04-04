@@ -6,14 +6,14 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 20:35:35 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 15:55:32 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/04 15:06:20 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ShrubberyCreationForm.hpp"
 
 
-ShrubberyCreationForm::ShrubberyCreationForm() : _target("Default") , AForm("default", 145, 137)
+ShrubberyCreationForm::ShrubberyCreationForm() : AForm("ShrubberyCreationForm", 145, 137), _target("Default")
 {
     std::cout << "ShrubberyCreationForm defaut constructor said hellow !!!!" << std::endl;
 }
@@ -36,7 +36,7 @@ ShrubberyCreationForm &ShrubberyCreationForm::operator=(const ShrubberyCreationF
     return (*this);
 }
 
-ShrubberyCreationForm::ShrubberyCreationForm(std::string target) : AForm("default", 145, 137) , _target(target) 
+ShrubberyCreationForm::ShrubberyCreationForm(std::string target) : AForm("ShrubberyCreationForm", 145, 137) , _target(target) 
 {
     std::cout << "ShrubberyCreationForm parameterised  constructor said hellow !!!!" << std::endl;
 }
