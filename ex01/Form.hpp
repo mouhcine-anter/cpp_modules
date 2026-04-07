@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/28 11:57:19 by manter            #+#    #+#             */
-/*   Updated: 2026/03/28 16:56:35 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 12:59:50 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#pragma once
+#ifndef FORM_HPP
+#define FORM_HPP
 
 #include <string>
 #include <iostream>
@@ -48,4 +49,6 @@ class Form
         };
 };
 
-std::ostream &operator<<(std::ostream &cout , Form &obj);
+std::ostream &operator<<(std::ostream &cout , const Form &obj);
+
+#endif

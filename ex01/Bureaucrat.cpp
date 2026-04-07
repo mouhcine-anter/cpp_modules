@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/28 11:57:40 by manter            #+#    #+#             */
-/*   Updated: 2026/03/29 17:30:36 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 14:52:26 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -98,8 +98,8 @@ void Bureaucrat::signForm(Form &form)
     }
     catch(std::exception &e)
     {
-        std::cout << this->getName() << " couldn’t sign " << form.getName() << " because " << e.what() << std::endl;
+        std::cout << this->getName() << " couldn’t sign " << form.getName() << " because his " << e.what() << std::endl;
         return ; 
     }
-    std::cout << this->getName() << " signed " << form.getName() << std::endl;
+    std::cout << this->getName() << " signed " << " in " << form.getName() << std::endl;
 }

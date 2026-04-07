@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 16:18:14 by manter            #+#    #+#             */
-/*   Updated: 2026/04/04 17:48:09 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/07 18:16:06 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,11 +18,13 @@ Intern::Intern()
 }
 Intern::Intern(const Intern &newVal)
 {
-    std::cout << "Bureaucrat copy constructor said hellow !!!!" << std::endl;
+    (void) newVal;
+    std::cout << "Intern copy constructor said hellow !!!!" << std::endl;
 }
 Intern &Intern::operator=(const Intern &old)
 {
-    std::cout << "Bureaucrat copy assignment operator said hellow !!!!" << std::endl;
+    (void) old;
+    std::cout << "Intern copy assignment operator said hellow !!!!" << std::endl;
     return(*this);
 }
 AForm *Intern::addShrubbery(std::string target)
@@ -61,5 +63,5 @@ AForm *Intern::makeForm(std::string formName, std::string target)
 
 Intern::~Intern()
 {
-    std::cout << "Bureaucrat distructor said hellow !!!!" << std::endl;
+    std::cout << "Intern distructor said hellow !!!!" << std::endl;
 }

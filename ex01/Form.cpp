@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/28 11:57:22 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 18:40:19 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 14:56:32 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,8 +91,8 @@ const char *Form::GradeTooLowException::what() const throw()
     return " Grade is too low ";
 }
 
-std::ostream &operator<<(std::ostream &out , Form &obj)
+std::ostream &operator<<(std::ostream &out , const Form &obj)
 {
-    out << obj.getName() << ", Form grade execute "<< obj.getGradeExec() << ", Form grade signe "<< obj.getGradeSigne() << std::endl;
+    out << obj.getName() << ", Form grade execute "<< obj.getGradeExec() << ", Form grade signe " << obj.getGradeSigne() <<  ", signed: " << obj.getIndicator() << std::endl;
     return out;
 }

@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/28 11:57:28 by manter            #+#    #+#             */
-/*   Updated: 2026/03/29 17:27:06 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 14:55:34 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,13 +18,15 @@ int main()
 {
     Bureaucrat a("adil", 20);
     Form form("refrence", 30, 40);
-    Bureaucrat c("amin", 31);
     a.signForm(form);
-    std::cout << a;
-     std::cout << form;
+    
+    Bureaucrat b("adil2", 31);
+    Form form2("refrence2", 30, 40);
+    b.signForm(form2);
 
-        c.signForm(form);
-        std::cout << c;
-
+    Bureaucrat c("adil3", 30);
+    c.signForm(form);
+    std::cout << form << std::endl;
+    std::cout << form2 << std::endl;
     return 0;
 }

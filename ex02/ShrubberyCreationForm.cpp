@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 20:35:35 by manter            #+#    #+#             */
-/*   Updated: 2026/04/04 15:06:20 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 19:47:32 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,7 +54,6 @@ void ShrubberyCreationForm::execute(const Bureaucrat &obj) const
     if (!outputFile.is_open())
         throw std::runtime_error("Failed to open file");
         
-
     outputFile << "    *    " << std::endl;
     outputFile << "   ***   " << std::endl;
     outputFile << "  *****  " << std::endl;

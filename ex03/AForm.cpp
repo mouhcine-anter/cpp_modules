@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 13:56:29 by manter            #+#    #+#             */
-/*   Updated: 2026/04/04 15:13:34 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 13:01:27 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,7 +102,7 @@ const char *AForm::FormNotSigned::what() const throw()
     return " the form is not signed yet !! ";
 }
 
-std::ostream &operator<<(std::ostream &out , AForm &obj)
+std::ostream &operator<<(std::ostream &out , const AForm &obj)
 {
     out << obj.getName() << ", AForm grade execute "<< obj.getGradeExec() << ", AForm grade signe "<< obj.getGradeSigne() << std::endl;
     return out;

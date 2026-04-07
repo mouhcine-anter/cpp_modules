@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 14:00:12 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 15:13:33 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 16:55:39 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ class AForm
         AForm(const std::string _name, const int _grade_signe, const int _grade_exec);
         AForm(const AForm &newVal);
         AForm &operator=(const AForm &old);
-        ~AForm();
+        virtual ~AForm();
     
         const std::string &getName() const;
         int getGradeSigne() const;
@@ -54,4 +54,4 @@ class AForm
         void isExecuted(const Bureaucrat& obj) const ;
 };
 
-std::ostream &operator<<(std::ostream &cout , AForm &obj);
+std::ostream &operator<<(std::ostream &cout , const AForm &obj);

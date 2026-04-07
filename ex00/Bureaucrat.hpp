@@ -6,12 +6,13 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 22:03:19 by manter            #+#    #+#             */
-/*   Updated: 2026/03/26 22:03:20 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/06 12:46:29 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 
-# pragma once 
+#ifndef BUREAUCRAT_HPP
+#define BUREAUCRAT_HPP
 
 #include <string>
 #include <iostream>
@@ -42,3 +43,5 @@ class Bureaucrat
         };
 };
 std::ostream &operator<<(std::ostream &out, const Bureaucrat &obj);
+
+#endif
