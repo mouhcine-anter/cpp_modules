@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 12:03:24 by manter            #+#    #+#             */
-/*   Updated: 2026/04/07 18:29:27 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 15:17:58 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,16 +43,17 @@ int main ()
     Intern someRandomIntern3;
     Bureaucrat d("failed", 3);
     AForm* rrf3;
-    rrf3 = someRandomIntern3.makeForm("presidential", "mouhcine2");
-    if (rrf3)
+    try
     {
+        rrf3 = someRandomIntern3.makeForm("presidential", "mouhcine2");
         d.signForm(*rrf3);
         d.executeForm(*rrf3);
         delete rrf3;
     }
-    else
-        std::cout << "form creation failed" << std::endl;
-    
+    catch(std::exception &e)
+    {
+        std::cout << e.what() << std::endl;
+    }
     delete rrf;
     delete rrf2;
     delete rrf1;

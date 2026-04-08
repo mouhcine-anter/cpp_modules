@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 16:18:14 by manter            #+#    #+#             */
-/*   Updated: 2026/04/07 18:16:06 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 15:14:22 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,7 +57,7 @@ AForm *Intern::makeForm(std::string formName, std::string target)
             return(arr[i](target));
         }
     }
-    std::cout << "Intern " << formName << " have not been created" << std::endl;
+    throw std::runtime_error("Intern have not been created");
     return (NULL);
 }
 

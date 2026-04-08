@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 14:00:12 by manter            #+#    #+#             */
-/*   Updated: 2026/04/07 09:43:50 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:47:20 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# pragma once
+#ifndef AFORM_HPP
+#define AFORM_HPP
 
 #include <string>
 #include <iostream>
@@ -40,14 +41,17 @@ class AForm
         
         class GradeTooHighException : public std::exception
         {
+            public :
             const char *what() const throw();
         };
         class GradeTooLowException : public std::exception
         {
+            public :
             const char *what() const throw();
         };
         class FormNotSigned : public std::exception 
         {
+            public :
             const char *what() const throw();
         };
         virtual void execute(Bureaucrat const & executor) const = 0;
@@ -55,3 +59,5 @@ class AForm
 };
 
 std::ostream &operator<<(std::ostream &cout , const AForm &obj);
+
+#endif

@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 18:05:38 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 18:30:09 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:47:30 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# pragma once 
+#ifndef BUREAUCRAT_HPP
+#define BUREAUCRAT_HPP
 
 #include <string>
 #include <iostream>
@@ -35,12 +36,15 @@ class Bureaucrat
         void signForm(AForm &form);
         class GradeTooHighException : public std::exception
         {
+            public :
             const char *what() const throw();
         };
         class GradeTooLowException : public std::exception
         {
+            public :
             const char *what() const throw();
         };
         void executeForm(const AForm &form) const;
 };
 std::ostream &operator<<(std::ostream &out, const Bureaucrat &obj);
+#endif

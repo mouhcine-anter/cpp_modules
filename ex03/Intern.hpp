@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 16:18:19 by manter            #+#    #+#             */
-/*   Updated: 2026/04/07 18:16:10 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 14:42:35 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# pragma once
+#ifndef INTERN_HPP
+# define INTERN_HPP
 
 #include <string>
 #include <iostream>
@@ -34,3 +35,5 @@ class Intern
         AForm *makeForm(std::string formName, std::string target);
 
 };
+
+#endif

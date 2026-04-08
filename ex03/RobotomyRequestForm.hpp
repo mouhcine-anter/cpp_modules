@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/03 15:16:30 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 17:52:20 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:35:16 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# pragma once
+#ifndef ROBOTOMYREQUESTFORM_HPP
+# define ROBOTOMYREQUESTFORM_HPP
 
 #include <string>
 #include <iostream>
@@ -30,3 +31,5 @@ class RobotomyRequestForm : public AForm
         void execute(const Bureaucrat &obj) const;
         std::string getTarget() const;
 };
+
+#endif
