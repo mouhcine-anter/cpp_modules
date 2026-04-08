@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/03 18:16:55 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 18:20:13 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:33:16 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# pragma once
+#ifndef PRESIDENTIACPARDONFORM_HPP
+#define PRESIDENTIACPARDONFORM_HPP
 
 #include <string>
 #include <iostream>
@@ -30,3 +31,5 @@ class PresidentialPardonForm : public AForm
         void execute(const Bureaucrat &obj) const;
         std::string getTarget() const;
 };
+
+#endif

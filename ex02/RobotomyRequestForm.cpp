@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/03 15:16:32 by manter            #+#    #+#             */
-/*   Updated: 2026/04/04 15:06:16 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:27:35 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,6 +54,12 @@ RobotomyRequestForm::~RobotomyRequestForm()
 void RobotomyRequestForm::execute(const Bureaucrat &obj) const
 {
     isExecuted(obj);    
+    int static flage;
+    if (flage == 0)
+    {
+        std::srand(std::time(NULL));
+        flage = 1;
+    }
     std::cout << "***noiiiiiiiizzzzzzzzz*" << std::endl;
     if (std::rand() % 2)
         std::cout << getTarget() <<  " has been robotomized successfull" << std::endl;

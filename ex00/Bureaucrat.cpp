@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 22:03:44 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 18:40:58 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 11:36:35 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,9 +39,9 @@ Bureaucrat &Bureaucrat::operator=(const Bureaucrat& old)
     {
         this->_grade = old._grade;
     }
-
     return (*this);
 }
+
 Bureaucrat::~Bureaucrat()
 {
     std::cout << "Bureaucrat distructor said hellow !!!!" << std::endl;

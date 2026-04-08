@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/26 22:03:19 by manter            #+#    #+#             */
-/*   Updated: 2026/04/06 12:46:29 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:46:35 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,11 +35,13 @@ class Bureaucrat
         void decrementGrade();
         class GradeTooHighException : public std::exception
         {
-            const char *what() const throw();
+            public :
+                const char *what() const throw();
         };
         class GradeTooLowException : public std::exception
         {
-            const char *what() const throw();
+            public :
+                const char *what() const throw();
         };
 };
 std::ostream &operator<<(std::ostream &out, const Bureaucrat &obj);

@@ -6,11 +6,12 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/02 20:35:33 by manter            #+#    #+#             */
-/*   Updated: 2026/04/03 15:53:11 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 14:34:36 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-# pragma once
+#ifndef SHRUBBERYCREATIONFORM_HPP
+# define SHRUBBERYCREATIONFORM_HPP
 
 #include <string>
 #include <iostream>
@@ -31,3 +32,5 @@ class ShrubberyCreationForm : public AForm
         void execute(const Bureaucrat &obj) const;
         std::string getTarget() const;
 };
+
+#endif

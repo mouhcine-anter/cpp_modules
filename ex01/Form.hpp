@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/28 11:57:19 by manter            #+#    #+#             */
-/*   Updated: 2026/04/06 12:59:50 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 13:46:51 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,10 +41,12 @@ class Form
         
         class GradeTooHighException : public std::exception
         {
+            public :
             const char *what() const throw();
         };
         class GradeTooLowException : public std::exception
         {
+            public :
             const char *what() const throw();
         };
 };

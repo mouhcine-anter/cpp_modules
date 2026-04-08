@@ -6,7 +6,7 @@
 /*   By: manter <manter@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 12:03:24 by manter            #+#    #+#             */
-/*   Updated: 2026/04/07 10:56:29 by manter           ###   ########.fr       */
+/*   Updated: 2026/04/08 14:37:52 by manter           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ int main ()
     b.signForm(form1);
     b.executeForm(form1);
     
-    ShrubberyCreationForm form2 ("mouhcine2");
+    ShrubberyCreationForm form2 ("mouhcie2");
     Bureaucrat c("test3", 146);
     c.signForm(form2);
     c.executeForm(form2);
