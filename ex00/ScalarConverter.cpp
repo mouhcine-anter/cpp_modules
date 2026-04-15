@@ -117,8 +117,10 @@ void ftFloat(std::string av)
         else
             std::cout << "char: '" << charVal << "'" << std::endl;
     }
-    if (floatVal > std::numeric_limits<int>::max() || floatVal < std::numeric_limits<int>::min())
+    if (static_cast<double>(floatVal) > std::numeric_limits<int>::max() || static_cast<double>(floatVal) < std::numeric_limits<int>::min())
+    {
         std::cout << "int: impossible" << std::endl;
+    }
     else
     {
         intVal = static_cast<int>(floatVal);
