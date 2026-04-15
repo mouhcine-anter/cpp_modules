@@ -45,7 +45,7 @@ void identify(Base& p)
         std::cout << "A" << std::endl;
         return ;
     }
-    catch(std::bad_cast& e)
+    catch(std::exception& e)
     {
     }
     try
@@ -55,7 +55,7 @@ void identify(Base& p)
         return ;
 
     }
-    catch(std::bad_cast& e)
+    catch(std::exception& e)
     {
     }
     try
@@ -65,7 +65,7 @@ void identify(Base& p)
         return ;
 
     }
-    catch(std::bad_cast& e)
+    catch(std::exception& e)
     {
     }
 }
