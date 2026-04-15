@@ -1,23 +1,35 @@
 #include "ScalarConverter.hpp"
 
+ScalarConverter::ScalarConverter(){}
+ScalarConverter::ScalarConverter(const ScalarConverter &old)
+{
+    (void)old;
+}
+ScalarConverter &ScalarConverter::operator=(const ScalarConverter &newVal)
+{
+    (void)newVal;
+    return (*this);
+}
+ScalarConverter::~ScalarConverter(){}
+
 bool isChar(const std::string& str) {
     if (str.length() == 1)
     {
-        if (std::isprint(str[0]))
+        if (!std::isdigit(str[0]))
         {
             return true;
         }
     }
     return (false);
 }
-std::string checkType(const std::string &input)
+std::string  checkType(const std::string &input)
 {   
     int i = 0;
     int dot_cmpt = 0;
     int f_cmpt = 0;
 
     if (input == "-inff" || input == "+inff" || input == "nanf"
-        || input == "-inf"|| input == "+inf"|| input == "nan")
+        || input == "-inf"|| input == "+inf"|| input == "nan"  || input == "inf"  || input == "inff")
             return (input);
     if (isChar(input))
         return ("char"); 
@@ -37,13 +49,12 @@ std::string checkType(const std::string &input)
         return ("NULL");
     if (f_cmpt == 1 && dot_cmpt == 1 && input[input.length() - 1] == 'f')
         return ("float");
-    else if (f_cmpt == 0 && dot_cmpt == 1 && input[input.length() - 1] != '.')
+    else if (f_cmpt == 0 && dot_cmpt == 1)
         return ("double");
     else if (f_cmpt == 0 && dot_cmpt == 0)
         return ("int");
     return ("NULL");
 }
-
 void ftInt(std::string av)
 {
     int intVal;
@@ -88,7 +99,6 @@ void ftFloat(std::string av)
 
     std::stringstream obj(av);
     obj >> floatVal;
-    
     if (obj.fail() || !obj.eof())
     {
         std::cout << "char: impossible" << std::endl;
@@ -235,12 +245,12 @@ void ScalarConverter::convert (std::string av)
             doFLoat(doubleVal);
             return ;
         }
-        if(result == "+inf")
+        if(result == "+inf" || result == "inf")
         {
             doubleVal = std::numeric_limits<double>::infinity();
             doFLoat(doubleVal);
         }
-        if(result == "-inf")
+        if(result == "-inf" )
         {
             doubleVal = -std::numeric_limits<double>::infinity();
             doFLoat(doubleVal);
@@ -257,7 +267,7 @@ void ScalarConverter::convert (std::string av)
             doDouble(floatVal); 
             return ;
         }
-        if(result == "+inff")
+        if(result == "+inff"  || result == "inff")
         {
             floatVal = std::numeric_limits<float>::infinity();
             doDouble(floatVal);

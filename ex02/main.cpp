@@ -2,9 +2,8 @@
 
 int main()
 {
-    std::srand(std::time(NULL));
     Base *test = generate();
-    identify(test);          
+    identify(test);
     identify(*test);     
     delete test;
 
@@ -16,6 +15,6 @@ int main()
     Base* obj3 = generate();
     identify(obj3);
     identify(*obj3);
-    delete obj3;  
+    delete obj3;
     return 0;
 }
