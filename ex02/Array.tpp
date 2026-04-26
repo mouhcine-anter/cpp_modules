@@ -10,7 +10,7 @@ Array<T>::Array(unsigned int n) : val(n)
     arr = new T[n]();
 }
 template <typename T>
-Array<T>::Array(const Array &old) : val(old.val) , arr(NULL)
+Array<T>::Array(const Array &old) : arr(NULL), val(old.val)
 {
     if (old.arr)
     {
