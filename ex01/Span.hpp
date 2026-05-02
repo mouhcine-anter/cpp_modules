@@ -1,3 +1,6 @@
+#ifndef SPAN_HPP
+#define SPAN_HPP
+
 #include <string>
 #include <iostream>
 #include <algorithm>
@@ -27,3 +30,4 @@ class Span
         int shortestSpan();
         int longestSpan();
 };
+ #endif

@@ -1,3 +1,6 @@
+#ifndef EAZYFIND_HPP
+#define EAZYFIND_HPP
+
 #include <iostream>
 #include <algorithm>
 #include <vector>
@@ -11,3 +14,5 @@ void easyfind( T firstPram ,int val)
         throw std::exception();
     std::cout << "the element " << val << "is found" << std::endl;
 }
+
+#endif
