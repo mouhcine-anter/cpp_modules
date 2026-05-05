@@ -27,7 +27,7 @@ class Span
         }
         std::vector<int> &getArr();
         void addNumber(int var);
-        int shortestSpan();
-        int longestSpan();
+        long shortestSpan();
+        long longestSpan();
 };
  #endif
