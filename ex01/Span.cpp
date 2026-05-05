@@ -35,9 +35,9 @@ void Span::addNumber(int var)
         throw std::exception();
     }
     arr.insert(arr.end() ,var);
-}   
+}
 
-long Span::shortestSpan()
+unsigned long Span::shortestSpan()
 {
     if(arr.size() < 2)
         throw std::exception();
@@ -56,7 +56,7 @@ long Span::shortestSpan()
     return old;
 }
 
-long Span::longestSpan()
+unsigned long Span::longestSpan()
 {
     if(arr.size() < 2)
         throw std::exception();
