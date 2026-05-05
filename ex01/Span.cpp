@@ -38,22 +38,20 @@ void Span::addNumber(int var)
 }   
 
 int Span::shortestSpan()
-{    
+{
+    if(arr.size() < 2)
+        throw std::exception();
     std::vector<int> tmp = arr;
     std::sort(tmp.begin(), tmp.end());
     std::vector<int>::iterator t;
     t = tmp.begin();
-    if(tmp.size() < 2)
-        throw std::exception();
     int old = *(t + 1) - *t ;
-    int i = 0;
     while (t + 1 != tmp.end())
     {
         int currnet = *(t + 1) - *t ;
         if(old > currnet)
             old = currnet;
         t++;
-        i++;
     }
     return old;
 }

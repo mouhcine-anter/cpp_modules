@@ -3,7 +3,7 @@
 int main()
 {
     std::vector<int> test1;
-    std::cout << test1.size();
+    std::cout << test1.size() << std::endl;
     for(int i = 0 ; i < 5 ; i++)
     {
         test1.push_back(i);

@@ -50,7 +50,7 @@ int main()
         std::cout << "error in the shortestSpan" << std::endl;
     }
     std::cout << sp.longestSpan() << std::endl;
-    ft_print(sp);
+    // ft_print(sp);
 
     return 0;
 }

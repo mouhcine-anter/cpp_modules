@@ -5,6 +5,7 @@
 #include <iostream>
 #include <stack>
 #include <deque>
+#include <vector>
 
 template <typename T>
 
@@ -16,8 +17,8 @@ class MutantStack : public std::stack<T>
         MutantStack(const MutantStack &obj);
         MutantStack &operator=(const MutantStack &obj);
 
-        typedef typename std::deque<T>::iterator iterator;
-        typedef typename std::deque<T>::const_iterator const_iterator;
+        typedef typename std::stack<T>::container_type::iterator iterator;
+        typedef typename std::stack<T>::container_type::const_iterator const_iterator;
         iterator begin();
         iterator end();
 
