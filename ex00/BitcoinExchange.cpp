@@ -8,7 +8,7 @@ BitcoinExchange::~BitcoinExchange()
 BitcoinExchange &BitcoinExchange::operator=(const BitcoinExchange &obj)
 {   
     if(this != &obj)
-    {   
+    {
         arr = obj.arr;
     }
     return *this;
@@ -36,8 +36,6 @@ int ftPrsval(std::string value)
 {
     for(size_t i = 0; i < value.size(); i++)
     {
-        if(!isdigit(value[i]) && value[i] != '.' && value[i] != '-')
-            throw std::exception();
         if(value[i] == '-')
         {
             std::cout<< "Error: not a positive number." << std::endl;
@@ -48,7 +46,7 @@ int ftPrsval(std::string value)
 }
 int ftSplit(std::string year, std::string month, std::string day, std::string value, std::string key)
 {
-    if(year.size() != 4 || atoi(year.c_str()) < 2009)
+    if(year.size() != 4 || atoi(year.c_str()) < 2009 || atoi(year.c_str()) > 2022)
     {
         std::cout<< "Error: bad input => " << key<<std::endl;
         return 1;
@@ -58,6 +56,12 @@ int ftSplit(std::string year, std::string month, std::string day, std::string va
         std::cout<< "Error: bad input => " << key<<std::endl;
         return 1;
     }
+    if(std::atoi(month.c_str()) > 12 || std::atoi(day.c_str()) > 31 || std::atoi(month.c_str()) == 00 || std::atoi(day.c_str()) == 00)
+    {
+        std::cout<< "Error: bad input => " << key<<std::endl;
+        return 1;
+    }
+
     if(ftPrsval(value))
         return 1;
     return 0;
@@ -67,11 +71,11 @@ void BitcoinExchange::ftParsInput(const char *av)
 {
     std::ifstream fi(av);
     if(!fi.is_open())
-    throw std::exception();
+        throw std::exception();
     std::string line;
     std::getline(fi, line);
     if(std::strcmp(line.c_str(), "date | value") != 0)
-    throw std::exception();
+        throw std::exception();
     while (std::getline(fi, line))
     {
         int cmptdot = 0;
@@ -86,7 +90,7 @@ void BitcoinExchange::ftParsInput(const char *av)
                 if(i != 11)
                     flage = 1;
             }
-            if(!isdigit(line[i]) && line[i] != '|' && line[i] != '-' && line[i] != ' '&& line[i] != '.')
+            if(!isdigit(line[i]) && line[i] != '|' && line[i] != '-' && line[i] != ' ' && line[i] != '.')
                 flage = 1;
             cmpt++;
         }
